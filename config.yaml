@@ -1,0 +1,7 @@
+---
+server:
+  appPort: 8081
+  debug: true
+redis:
+  redisHost: redis-15847.c328.europe-west3-1.gce.cloud.redislabs.com:15847
+  
